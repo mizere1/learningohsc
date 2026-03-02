@@ -5,6 +5,8 @@ export interface UserData {
   role: 'learner' | 'admin';
   approved: boolean;
   feeBalance: number;
+  unlockCode?: string;
+  curriculum?: Curriculum;
   exams?: { [key: string]: ExamAttempt };
   unitProgress?: { [key: string]: UnitProgress };
 }
