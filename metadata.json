@@ -1,0 +1,5 @@
+{
+  "name": "Oxford Home Study Portal",
+  "description": "An online learning platform portal for learners and administrators, powered by Firebase. Admins can approve new learners, and learners can view their fee balance.",
+  "requestFramePermissions": []
+}
